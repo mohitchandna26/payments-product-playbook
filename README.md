@@ -17,8 +17,9 @@ These frameworks come from 15+ years of building merchant platforms, local payme
 | 01 | [Standardise before you automate](frameworks/01-standardise-before-you-automate.md) | Onboarding or ops is slow and everyone wants to "automate it" |
 | 02 | [Local payment method launch checklist](frameworks/02-lpm-launch-checklist.md) | You're adding a wallet, A2A, BNPL or cash method to your stack |
 | 03 | [Legacy platform sunset playbook](frameworks/03-legacy-sunset-playbook.md) | A monolith is slowing you down but still carries live traffic |
+| 04 | [Dispute & chargeback readiness](frameworks/04-dispute-chargeback-readiness.md) | You're launching a method or seeing unexpected chargeback losses |
 
-Coming next: dispute and chargeback readiness, recurring and tokenised payments design, and pricing payment methods for PSPs.
+Coming next: recurring and tokenised payments design, and pricing payment methods for PSPs.
 
 ## How to use these
 
